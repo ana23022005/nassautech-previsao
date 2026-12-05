@@ -62,9 +62,11 @@ npm run preview          # testa o build localmente
 ## Equipe
 | Nome | Matrícula | Contribuição |
 |---|---|---|
-| [Nome Completo] | [Matrícula] | [Contribuição] |
-| [Nome Completo] | [Matrícula] | [Contribuição] |
-| [Nome Completo] | [Matrícula] | [Contribuição] |
+| [Ana Vitória Cavalcanti Marinho] | [01645658] | [Construção do aplicativo (front-end, camada de serviços, motor de previsão, validações e interface) e deploy] |
+| [Andrellyne Luiza de Morais] | [01574469] | [Construção do vídeo de apresentação (roteiro, gravação e edição)] |
+| [Danilo Mateus Silva do Nascimento] | [01615380] | [Construção do vídeo de apresentação (roteiro, gravação e edição)] |
+| [Maria Luiza da Silva Pontes] | [01589647] | [Construção do vídeo de apresentação (roteiro, gravação e edição)]
+| [Matheus Henrique Chaves de Menezes] | [01635880] | [Construção do aplicativo (front-end, camada de serviços, motor de previsão, validações e interface) e deploy]
 
 ## Link do sistema publicado (Deploy)
-[Inserir link do deploy aqui, ex.: https://nassautech-previsao.vercel.app]
+[https://nassautech-previsao.vercel.app]
