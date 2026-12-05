@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-[#f5f8f8] text-slate-800 antialiased; }
+input:focus-visible, select:focus-visible, button:focus-visible { @apply outline-2 outline-offset-2 outline-petrol-500; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
